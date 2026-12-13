@@ -133,7 +133,7 @@ func main() {
       </ul>
       <h3>🌱 Recently Created</h3>
       <ul>
-      {{- range recentRepos 5}}
+      {{- range recentCreatedRepos 5}}
         {{- if not .IsPrivate}}
         <li><a href="{{.URL}}"><strong>{{.Name}}</strong></a>{{if .Description}} — {{.Description}}{{end}}</li>
         {{- end}}

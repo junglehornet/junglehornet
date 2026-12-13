@@ -5,75 +5,67 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://ocean-lang.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=640&lines=Building+the+Ocean+programming+language;Crafting+Moha+Linux+(Arch+%2B+Hyprland);Low-level+systems%2C+compilers+%26+terminal+UIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=660&lines=Creator+of+the+Ocean+programming+language+(ocean-lang.dev);Self-hosted+systems+compiler+%E2%80%A2+Go-inspired+syntax+%E2%80%A2+No+GC;Low-level+systems%2C+Linux+tooling+%26+terminal+UIs" alt="Typing SVG" />
 </a>
 
 <br />
 
 <!-- Quick Links & Core Stack Badges -->
 <p>
-  <a href="https://ocean-lang.dev"><img src="https://img.shields.io/badge/Ocean%20Lang-ocean--lang.dev-059669?style=for-the-badge&logo=BookStack&logoColor=ecfdf5&labelColor=064e3b" alt="Ocean Website" /></a>
-  <a href="https://github.com/ocean-foundation/ocean"><img src="https://img.shields.io/badge/Ocean%20Compiler-Self--Hosted-10b981?style=for-the-badge&logo=github&logoColor=022c22&labelColor=064e3b" alt="Ocean Compiler" /></a>
-  <a href="https://github.com/junglehornet/mohaLinux"><img src="https://img.shields.io/badge/Moha%20Linux-Arch%20%2B%20Hyprland-10b981?style=for-the-badge&logo=archlinux&logoColor=ecfdf5&labelColor=064e3b" alt="Moha Linux" /></a>
+  <a href="https://ocean-lang.dev"><img src="https://img.shields.io/badge/Ocean%20Website-ocean--lang.dev-10b981?style=for-the-badge&logo=BookStack&logoColor=022c22&labelColor=064e3b" alt="Ocean Website" /></a>
+  <a href="https://github.com/ocean-foundation/ocean"><img src="https://img.shields.io/badge/Ocean%20Compiler-GitHub-059669?style=for-the-badge&logo=github&logoColor=ecfdf5&labelColor=064e3b" alt="Ocean Compiler" /></a>
+  <a href="https://ocean-lang.dev/docs/getting-started/"><img src="https://img.shields.io/badge/Get%20Started-Docs-059669?style=for-the-badge&logo=readthedocs&logoColor=ecfdf5&labelColor=064e3b" alt="Ocean Docs" /></a>
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/Ocean-064e3b?style=flat-square&logoColor=34d399" alt="Ocean" />
   <img src="https://img.shields.io/badge/C-064e3b?style=flat-square&logo=c&logoColor=34d399" alt="C" />
   <img src="https://img.shields.io/badge/Go-064e3b?style=flat-square&logo=go&logoColor=34d399" alt="Go" />
   <img src="https://img.shields.io/badge/Rust-064e3b?style=flat-square&logo=rust&logoColor=34d399" alt="Rust" />
+  <img src="https://img.shields.io/badge/Java-064e3b?style=flat-square&logo=openjdk&logoColor=34d399" alt="Java" />
   <img src="https://img.shields.io/badge/Shell-064e3b?style=flat-square&logo=gnubash&logoColor=34d399" alt="Shell" />
-  <img src="https://img.shields.io/badge/Python-064e3b?style=flat-square&logo=python&logoColor=34d399" alt="Python" />
   <img src="https://img.shields.io/badge/Arch%20Linux-064e3b?style=flat-square&logo=archlinux&logoColor=34d399" alt="Arch Linux" />
   <img src="https://img.shields.io/badge/Hyprland-064e3b?style=flat-square&logo=hyprland&logoColor=34d399" alt="Hyprland" />
-  <img src="https://img.shields.io/badge/Helix%20%2F%20Neovim-064e3b?style=flat-square&logo=neovim&logoColor=34d399" alt="Neovim" />
 </p>
 
 </div>
 
 ---
 
-## 🌿 Featured Projects
+## 🌊 Flagship Project — [Ocean Programming Language](https://ocean-lang.dev)
+<p>
+  <strong><a href="https://ocean-lang.dev">Ocean</a></strong> is a procedural low-level systems programming language with Go-inspired syntax, a minimal runtime, and no garbage collector — giving you the control and speed of C with modern tooling and ergonomics.
+</p>
+
+<p>
+  <a href="https://ocean-lang.dev"><img src="https://img.shields.io/badge/Website-ocean--lang.dev-10b981?style=flat-square&labelColor=064e3b" alt="Ocean Website" /></a>
+  <a href="https://github.com/ocean-foundation/ocean/releases/latest"><img src="https://img.shields.io/github/v/release/ocean-foundation/ocean?style=flat-square&color=10b981&labelColor=064e3b" alt="Ocean Latest Release" /></a>
+  <a href="https://github.com/ocean-foundation/ocean/stargazers"><img src="https://img.shields.io/github/stars/ocean-foundation/ocean?style=flat-square&color=10b981&labelColor=064e3b" alt="Ocean Stars" /></a>
+  <a href="https://github.com/ocean-foundation/ocean/commits/main"><img src="https://img.shields.io/github/last-commit/ocean-foundation/ocean?style=flat-square&color=059669&labelColor=064e3b" alt="Ocean Last Commit" /></a>
+</p>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌊 <a href="https://github.com/ocean-foundation/ocean">Ocean Programming Language</a></h3>
-      <p><em>Procedural low-level programming language with go-inspired syntax.</em></p>
+    <td width="55%" valign="top">
       <p>
         <a href="https://github.com/ocean-foundation/ocean"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ocean-foundation&repo=ocean&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a" alt="Ocean Repository Card" /></a>
       </p>
       <ul>
-        <li><strong>Self-hosted compiler</strong> with Go-inspired syntax, minimal runtime, and no GC</li>
-        <li><strong>Memory contract:</strong> safe built-in types by default, full low-level control when you want it</li>
-        <li><strong>Ecosystem:</strong> <a href="https://ocean-lang.dev">website</a>, <a href="https://github.com/ocean-foundation/ocean-src">stdlib</a>, <a href="https://github.com/ocean-foundation/tree-sitter-ocean">tree-sitter</a>, <a href="https://github.com/ocean-foundation/ocean-plugin">editor plugins</a>, <a href="https://github.com/junglehornet/minesweeper">minesweeper</a> &amp; <a href="https://github.com/junglehornet/gitui">gitui</a></li>
+        <li><strong>Self-hosted compiler</strong> built for speed, simplicity, and clean Go-style packages</li>
+        <li><strong>Memory contract:</strong> use built-in types (strings, dynamic arrays) without leaking memory, or drop down to raw pointers for full control</li>
+        <li><strong>Ecosystem:</strong>
+          <a href="https://ocean-lang.dev">ocean-lang.dev</a> •
+          <a href="https://github.com/ocean-foundation/ocean-src">stdlib</a> •
+          <a href="https://github.com/ocean-foundation/installer">installer</a> •
+          <a href="https://github.com/ocean-foundation/tree-sitter-ocean">tree-sitter</a> •
+          <a href="https://github.com/ocean-foundation/ocean-plugin">editor plugins</a> •
+          <a href="https://github.com/junglehornet/minesweeper">minesweeper</a> •
+          <a href="https://github.com/junglehornet/gitui">gitui</a>
+        </li>
       </ul>
-      <p>
-        <a href="https://github.com/ocean-foundation/ocean/releases/latest"><img src="https://img.shields.io/github/v/release/ocean-foundation/ocean?style=flat-square&color=10b981&labelColor=064e3b" alt="Ocean Latest Release" /></a>
-        <a href="https://github.com/ocean-foundation/ocean/stargazers"><img src="https://img.shields.io/github/stars/ocean-foundation/ocean?style=flat-square&color=10b981&labelColor=064e3b" alt="Ocean Stars" /></a>
-        <a href="https://github.com/ocean-foundation/ocean/commits/main"><img src="https://img.shields.io/github/last-commit/ocean-foundation/ocean?style=flat-square&color=059669&labelColor=064e3b" alt="Ocean Last Commit" /></a>
-      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🐧 <a href="https://github.com/junglehornet/mohaLinux">Moha Linux</a></h3>
-      <p><em>Custom Arch-based desktop Linux OS</em></p>
-      <p>
-        <a href="https://github.com/junglehornet/mohaLinux"><img src="https://github-readme-stats.vercel.app/api/pin/?username=junglehornet&repo=mohaLinux&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a" alt="Moha Linux Repository Card" /></a>
-      </p>
-      <ul>
-        <li><strong>Arch + Hyprland desktop</strong> configured out of the box as a clean starting point</li>
-        <li><strong>Emerald aesthetic:</strong> custom SDDM theme, Waybar, Kitty, Fish + Starship, Helix &amp; Neovim</li>
-        <li><strong>Automated setup:</strong> <code>install.sh</code> wraps <code>archinstall</code> for fresh installs or existing Arch systems</li>
-      </ul>
-      <p>
-        <a href="https://github.com/junglehornet/mohaLinux/stargazers"><img src="https://img.shields.io/github/stars/junglehornet/mohaLinux?style=flat-square&color=10b981&labelColor=064e3b" alt="Moha Linux Stars" /></a>
-        <a href="https://github.com/junglehornet/mohaLinux/commits/main"><img src="https://img.shields.io/github/last-commit/junglehornet/mohaLinux?style=flat-square&color=059669&labelColor=064e3b" alt="Moha Linux Last Commit" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary>🧪 <strong>Peek at Ocean syntax</strong></summary>
+    <td width="45%" valign="top">
+      <p><strong>Ocean at a glance:</strong></p>
 
 ```go
 package main;
@@ -81,11 +73,44 @@ package main;
 import "io";
 
 func main() {
-    io.Println("Hello from Ocean!");
+    name := "Ocean";
+    io.Println("Hello from " + name + "!");
 }
 ```
 
-</details>
+      <p>
+        👉 Explore docs &amp; downloads at <a href="https://ocean-lang.dev"><strong>ocean-lang.dev</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🌿 Other Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🐧 <a href="https://github.com/junglehornet/mohaLinux">Moha Linux</a></h4>
+      <p>Custom Arch-based desktop Linux OS with a preconfigured Hyprland environment, emerald SDDM theme, Kitty, Fish + Starship, Helix/Neovim, and an <code>archinstall</code>-wrapping setup script.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/junglehornet/ocean-v5">ocean-v5</a></h4>
+      <p>VEX V5 PROS library bindings for writing robotics programs in the Ocean programming language.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⛏️ Minecraft Mods</h4>
+      <p>Custom Java Minecraft mods and gameplay tweaks, including <a href="https://github.com/junglehornet/bottledXP"><strong>bottledXP</strong></a> and <a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📚 jlox</h4>
+      <p>A Java tree-walk interpreter for the Lox programming language, exploring lexing, parsing, and AST evaluation from <em>Crafting Interpreters</em>.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -145,7 +170,7 @@ func main() {
 <details>
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 98441)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 98444)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)

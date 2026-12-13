@@ -47,7 +47,7 @@
 
 - **Self-hosted compiler** emitting LLVM IR with Go-style packages, built-in LSP (`ocean check --lsp`), and cross-compilation (Linux, macOS, Windows, Wasm)
 - **Memory contract:** use owned built-in types (`string`, `[]T`, `map[K]V`) without leaking memory, or drop down to raw pointers and `buffer<T>` for full low-level control
-- **Ecosystem:** [ocean-lang.dev](https://ocean-lang.dev) • [stdlib](https://github.com/ocean-foundation/ocean-src) • [installer](https://github.com/ocean-foundation/installer) • [tree-sitter](https://github.com/ocean-foundation/tree-sitter-ocean) • [editor plugins](https://github.com/ocean-foundation/ocean-plugin) • [minesweeper](https://github.com/junglehornet/minesweeper) • [gitui](https://github.com/junglehornet/gitui)
+- **Ecosystem:** [ocean-lang.dev](https://ocean-lang.dev) • [stdlib](https://github.com/ocean-foundation/ocean-src) • [installer](https://github.com/ocean-foundation/installer) • [tree-sitter](https://github.com/ocean-foundation/tree-sitter-ocean) • [editor plugins](https://github.com/ocean-foundation/ocean-plugin)
 
 <details>
 <summary>🧪 <strong>Ocean at a glance — language features &amp; code examples</strong></summary>
@@ -207,7 +207,7 @@ extern func half(x i32) float {
     <td width="50%" valign="top">
       <h3>🚀 Recent Releases</h3>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/v0.5.0"><code>v0.5.0</code></a> <em>(1 day ago)</em></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/nightly-2026.12.12"><code>nightly-2026.12.12</code></a> <em>(today)</em></li>
         <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> — <a href="https://github.com/ocean-foundation/installer/releases/tag/v0.1.1"><code>v0.1.1</code></a> <em>(2 weeks ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-c"><strong>ocean-c</strong></a> — <a href="https://github.com/ocean-foundation/ocean-c/releases/tag/nightly-2026.11.23"><code>nightly-2026.11.23</code></a> <em>(2 weeks ago)</em></li>
       </ul>
@@ -226,7 +226,7 @@ extern func half(x i32) float {
 <details>
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 98968)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 98977)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)

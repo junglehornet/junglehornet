@@ -35,9 +35,8 @@
 ## 🌊 Flagship Project — [Ocean Programming Language](https://ocean-lang.dev)
 
 {{- with repo "ocean-foundation" "ocean"}}
-<p>
-  <strong><a href="https://ocean-lang.dev">Ocean</a></strong> is a procedural low-level systems programming language with Go-inspired syntax, a minimal runtime, and no garbage collector — giving you the control and speed of C with modern tooling and ergonomics.
-</p>
+
+**[Ocean](https://ocean-lang.dev)** is a procedural low-level systems programming language with Go-inspired syntax, a minimal runtime, and no garbage collector — giving you the control and speed of C with modern tooling and ergonomics.
 
 <p>
   <a href="https://ocean-lang.dev"><img src="https://img.shields.io/badge/Website-ocean--lang.dev-10b981?style=flat-square&labelColor=064e3b" alt="Ocean Website" /></a>
@@ -46,46 +45,103 @@
   <a href="{{.URL}}/commits/main"><img src="https://img.shields.io/github/last-commit/ocean-foundation/ocean?style=flat-square&color=059669&labelColor=064e3b" alt="Ocean Last Commit" /></a>
 </p>
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <p>
-        <a href="{{.URL}}"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ocean-foundation&repo=ocean&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a" alt="Ocean Repository Card" /></a>
-      </p>
-      <ul>
-        <li><strong>Self-hosted compiler</strong> built for speed, simplicity, and clean Go-style packages</li>
-        <li><strong>Memory contract:</strong> use built-in types (strings, dynamic arrays) without leaking memory, or drop down to raw pointers for full control</li>
-        <li><strong>Ecosystem:</strong>
-          <a href="https://ocean-lang.dev">ocean-lang.dev</a> •
-          <a href="https://github.com/ocean-foundation/ocean-src">stdlib</a> •
-          <a href="https://github.com/ocean-foundation/installer">installer</a> •
-          <a href="https://github.com/ocean-foundation/tree-sitter-ocean">tree-sitter</a> •
-          <a href="https://github.com/ocean-foundation/ocean-plugin">editor plugins</a> •
-          <a href="https://github.com/junglehornet/minesweeper">minesweeper</a> •
-          <a href="https://github.com/junglehornet/gitui">gitui</a>
-        </li>
-      </ul>
-    </td>
-    <td width="45%" valign="top">
-      <p><strong>Ocean at a glance:</strong></p>
+<a href="{{.URL}}"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ocean-foundation&repo=ocean&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a" alt="Ocean Repository Card" /></a>
+
+- **Self-hosted compiler** emitting LLVM IR with Go-style packages, built-in LSP (`ocean check --lsp`), and cross-compilation (Linux, macOS, Windows, Wasm)
+- **Memory contract:** use owned built-in types (`string`, `[]T`, `map[K]V`) without leaking memory, or drop down to raw pointers and `buffer<T>` for full low-level control
+- **Ecosystem:** [ocean-lang.dev](https://ocean-lang.dev) • [stdlib](https://github.com/ocean-foundation/ocean-src) • [installer](https://github.com/ocean-foundation/installer) • [tree-sitter](https://github.com/ocean-foundation/tree-sitter-ocean) • [editor plugins](https://github.com/ocean-foundation/ocean-plugin) • [minesweeper](https://github.com/junglehornet/minesweeper) • [gitui](https://github.com/junglehornet/gitui)
+
+<details>
+<summary>🧪 <strong>Ocean at a glance — language features &amp; code examples</strong></summary>
+
+#### 1. Go-inspired syntax, multiple returns &amp; owned collections (no GC)
+Built-in strings, dynamic arrays (`[]T`), and hash maps (`map[K]V`) are automatically managed by value ownership — no garbage collector required.
 
 ```go
 package main;
 
 import "io";
 
+func stats(values ...int) (int, int) {
+    total := 0;
+    for (_, v := range values) {
+        total += v;
+    }
+    return total, len(values);
+}
+
 func main() {
-    name := "Ocean";
-    io.Println("Hello from " + name + "!");
+    nums: []int = {10, 20, 30};
+    sum, count := stats(nums...);
+    io.Println(sum, count); // 60 3
 }
 ```
 
-      <p>
-        👉 Explore docs &amp; downloads at <a href="https://ocean-lang.dev"><strong>ocean-lang.dev</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
+#### 2. Algebraic enums &amp; exhaustive `match`
+Nominal tagged enums carry unit, tuple, or record payloads and pair with exhaustive `match` statements for safe branching.
+
+```go
+enum Result<T> {
+    value(T),
+    error(string),
+}
+
+func unwrapOr<T>(res Result<T>, fallback T) T {
+    match (res) {
+        Result.value(v) => return v;
+        Result.error(_) => return fallback;
+    }
+}
+```
+
+#### 3. Generics, type-list constraints &amp; methods
+Angle-bracket generics support type-list constraints (`int | float`, `~int`), generic structs, and value/pointer receiver methods.
+
+```go
+struct Box<T> {
+    value T;
+}
+
+func (b *Box<T>) Set(v T) {
+    b.value = v;
+}
+
+func add<T int | float>(a, b T) T {
+    return a + b;
+}
+```
+
+#### 4. Arbitrary-width integers &amp; packed bitfields
+Built-in `varint(n)` / `varuint(n)` types (up to millions of bits) and compact struct bitfields make binary protocols and hardware registers natural to express.
+
+```go
+type u128 varuint(128);
+
+struct Flags {
+    low   uint : 4;
+    high  uint : 4;
+    ready bool : 1;
+}
+```
+
+#### 5. Direct C interoperability (`extern` &amp; `extern func`)
+Call C functions directly with `extern` declarations, or expose C-ABI entry points from Ocean libraries with `extern func`.
+
+```go
+extern i32 puts(buffer<i8> text);
+
+func greet() {
+    extern.puts("Hello from Ocean!\0".data);
+}
+
+extern func half(x i32) float {
+    return x->float / 2;
+}
+```
+
+👉 Explore full docs, examples, and downloads at **[ocean-lang.dev](https://ocean-lang.dev)**!
+
+</details>
 {{- end}}
 
 ---

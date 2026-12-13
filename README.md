@@ -175,7 +175,7 @@ extern func half(x i32) float {
 <div align="center">
 
 <p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=junglehornet&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a&ring_color=10b981" alt="JungleHornet GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=junglehornet&show_icons=true&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a&ring_color=10b981" alt="JungleHornet GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=junglehornet&layout=compact&langs_count=8&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a" alt="Top Languages" />
 </p>
 
@@ -226,7 +226,7 @@ extern func half(x i32) float {
 <details>
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 98447)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 98968)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)

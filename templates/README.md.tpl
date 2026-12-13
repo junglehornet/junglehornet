@@ -178,7 +178,7 @@ extern func half(x i32) float {
 <div align="center">
 
 <p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=junglehornet&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a&ring_color=10b981" alt="JungleHornet GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=junglehornet&show_icons=true&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a&ring_color=10b981" alt="JungleHornet GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=junglehornet&layout=compact&langs_count=8&bg_color=0d1117&title_color=34d399&text_color=d1fae5&icon_color=10b981&border_color=1f4d3a" alt="Top Languages" />
 </p>
 

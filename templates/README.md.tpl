@@ -49,7 +49,7 @@
 
 - **Self-hosted compiler** emitting LLVM IR with Go-style packages, built-in LSP (`ocean check --lsp`), and cross-compilation (Linux, macOS, Windows, Wasm)
 - **Memory contract:** use owned built-in types (`string`, `[]T`, `map[K]V`) without leaking memory, or drop down to raw pointers and `buffer<T>` for full low-level control
-- **Ecosystem:** [ocean-lang.dev](https://ocean-lang.dev) • [stdlib](https://github.com/ocean-foundation/ocean-src) • [installer](https://github.com/ocean-foundation/installer) • [tree-sitter](https://github.com/ocean-foundation/tree-sitter-ocean) • [editor plugins](https://github.com/ocean-foundation/ocean-plugin) • [minesweeper](https://github.com/junglehornet/minesweeper) • [gitui](https://github.com/junglehornet/gitui)
+- **Ecosystem:** [ocean-lang.dev](https://ocean-lang.dev) • [stdlib](https://github.com/ocean-foundation/ocean-src) • [installer](https://github.com/ocean-foundation/installer) • [tree-sitter](https://github.com/ocean-foundation/tree-sitter-ocean) • [editor plugins](https://github.com/ocean-foundation/ocean-plugin)
 
 <details>
 <summary>🧪 <strong>Ocean at a glance — language features &amp; code examples</strong></summary>

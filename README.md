@@ -194,14 +194,14 @@ extern func half(x i32) float {
     <td width="50%" valign="top">
       <h3>🛠️ Recent Contributions</h3>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> — Ocean installer <em>(2 days ago)</em></li>
+        <li><a href="https://github.com/junglehornet/ocean-v5"><strong>ocean-v5</strong></a> — Vex V5 PROS library bindings for ocean <em>(today)</em></li>
         <li><a href="https://github.com/ocean-foundation/oceanlang-website"><strong>oceanlang-website</strong></a> — Website for the Ocean programming language, built with SvelteKit and hosted on Cloudflare Workers. <em>(2 days ago)</em></li>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — Procedural low-level programming language with go-inspired syntax. <em>(2 days ago)</em></li>
+        <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> <em>(2 days ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-src"><strong>ocean-src</strong></a> — Ocean standard library <em>(2 days ago)</em></li>
         <li><a href="https://github.com/VRC-Aperture-Labs/GLaDOSv4"><strong>GLaDOSv4</strong></a> <em>(2 days ago)</em></li>
-        <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> <em>(2 days ago)</em></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — Procedural low-level programming language with go-inspired syntax. <em>(2 days ago)</em></li>
+        <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> — Ocean installer <em>(2 days ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-plugin"><strong>ocean-plugin</strong></a> — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. <em>(1 week ago)</em></li>
-        <li><a href="https://github.com/junglehornet/minesweeper"><strong>minesweeper</strong></a> — Minesweeper TUI in Ocean with keyboard and mouse controls, save/resume, and searchable TOML themes <em>(2 weeks ago)</em></li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -226,7 +226,7 @@ extern func half(x i32) float {
 <details>
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 100684)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 101796)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)

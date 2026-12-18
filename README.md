@@ -194,8 +194,8 @@ extern func half(x i32) float {
     <td width="50%" valign="top">
       <h3>🛠️ Recent Contributions</h3>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/oceanlang-website"><strong>oceanlang-website</strong></a> — Website for the Ocean programming language, built with SvelteKit and hosted on Cloudflare Workers. <em>(2 days ago)</em></li>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — Procedural low-level programming language with go-inspired syntax. <em>(2 days ago)</em></li>
+        <li><a href="https://github.com/ocean-foundation/oceanlang-website"><strong>oceanlang-website</strong></a> — Website for the Ocean programming language, built with SvelteKit and hosted on Cloudflare Workers. <em>(today)</em></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — Procedural low-level programming language with go-inspired syntax. <em>(1 day ago)</em></li>
         <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> <em>(3 days ago)</em></li>
         <li><a href="https://github.com/junglehornet/ocean-v5"><strong>ocean-v5</strong></a> — Vex V5 PROS library bindings for ocean <em>(3 days ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-plugin"><strong>ocean-plugin</strong></a> — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. <em>(3 days ago)</em></li>
@@ -207,7 +207,7 @@ extern func half(x i32) float {
     <td width="50%" valign="top">
       <h3>🚀 Recent Releases</h3>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/nightly-2026.12.16"><code>nightly-2026.12.16</code></a> <em>(1 day ago)</em></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/nightly-2026.12.17"><code>nightly-2026.12.17</code></a> <em>(today)</em></li>
         <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> — <a href="https://github.com/junglehornet/rocketTrades/releases/tag/v2.1.0"><code>v2.1.0</code></a> <em>(2 days ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> — <a href="https://github.com/ocean-foundation/installer/releases/tag/v0.1.2"><code>v0.1.2</code></a> <em>(5 days ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-c"><strong>ocean-c</strong></a> — <a href="https://github.com/ocean-foundation/ocean-c/releases/tag/nightly-2026.11.23"><code>nightly-2026.11.23</code></a> <em>(3 weeks ago)</em></li>
@@ -227,7 +227,7 @@ extern func half(x i32) float {
 <details>
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 104141)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 104445)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)

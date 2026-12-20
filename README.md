@@ -207,7 +207,7 @@ extern func half(x i32) float {
     <td width="50%" valign="top">
       <h3>🚀 Recent Releases</h3>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/nightly-2026.12.18"><code>nightly-2026.12.18</code></a> <em>(1 day ago)</em></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/nightly-2026.12.19"><code>nightly-2026.12.19</code></a> <em>(today)</em></li>
         <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> — <a href="https://github.com/junglehornet/rocketTrades/releases/tag/v2.1.0"><code>v2.1.0</code></a> <em>(4 days ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> — <a href="https://github.com/ocean-foundation/installer/releases/tag/v0.1.2"><code>v0.1.2</code></a> <em>(1 week ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-c"><strong>ocean-c</strong></a> — <a href="https://github.com/ocean-foundation/ocean-c/releases/tag/nightly-2026.11.23"><code>nightly-2026.11.23</code></a> <em>(3 weeks ago)</em></li>
@@ -227,12 +227,12 @@ extern func half(x i32) float {
 <details>
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 105910)
+- [mohaLinux](https://github.com/junglehornet/mohaLinux) — custom arch-based desktop linux OS (⭐ 2)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 106147)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)
 - [tree-sitter-ocean](https://github.com/ocean-foundation/tree-sitter-ocean) — tree-sitter grammar for Ocean (⭐ 1)
-- [ocean-src](https://github.com/ocean-foundation/ocean-src) — Ocean standard library (⭐ 2)
 
 </details>
 

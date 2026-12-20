@@ -228,7 +228,7 @@ extern func half(x i32) float {
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
 - [mohaLinux](https://github.com/junglehornet/mohaLinux) — custom arch-based desktop linux OS (⭐ 2)
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 106394)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 106555)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)

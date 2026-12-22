@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://ocean-lang.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=660&lines=Creator+of+the+Ocean+programming+language+(ocean-lang.dev);Self-hosted+systems+compiler+%E2%80%A2+Go-inspired+syntax+%E2%80%A2+No+GC;Low-level+systems%2C+Linux+tooling+%26+terminal+UIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=660&lines=Creator+of+the+Ocean+programming+language+(ocean-lang.dev)" alt="Typing SVG" />
 </a>
 
 <br />

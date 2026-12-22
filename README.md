@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://ocean-lang.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=660&lines=Creator+of+the+Ocean+programming+language+(ocean-lang.dev);Self-hosted+systems+compiler+%E2%80%A2+Go-inspired+syntax+%E2%80%A2+No+GC;Low-level+systems%2C+Linux+tooling+%26+terminal+UIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=660&lines=Creator+of+the+Ocean+programming+language+(ocean-lang.dev)" alt="Typing SVG" />
 </a>
 
 <br />
@@ -194,20 +194,20 @@ extern func half(x i32) float {
     <td width="50%" valign="top">
       <h3>🛠️ Recent Contributions</h3>
       <ul>
+        <li><a href="https://github.com/ocean-foundation/oceanlang-website"><strong>oceanlang-website</strong></a> — Website for the Ocean programming language, built with SvelteKit and hosted on Cloudflare Workers. <em>(today)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-src"><strong>ocean-src</strong></a> — Ocean standard library <em>(today)</em></li>
+        <li><a href="https://github.com/VRC-Aperture-Labs/GLaDOSv4"><strong>GLaDOSv4</strong></a> <em>(today)</em></li>
+        <li><a href="https://github.com/junglehornet/ocean-v5"><strong>ocean-v5</strong></a> — Vex V5 PROS library bindings for ocean <em>(today)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — Procedural low-level programming language with go-inspired syntax. <em>(today)</em></li>
-        <li><a href="https://github.com/ocean-foundation/oceanlang-website"><strong>oceanlang-website</strong></a> — Website for the Ocean programming language, built with SvelteKit and hosted on Cloudflare Workers. <em>(1 day ago)</em></li>
         <li><a href="https://github.com/junglehornet/mohaLinux"><strong>mohaLinux</strong></a> — custom arch-based desktop linux OS <em>(1 day ago)</em></li>
-        <li><a href="https://github.com/junglehornet/ocean-v5"><strong>ocean-v5</strong></a> — Vex V5 PROS library bindings for ocean <em>(1 week ago)</em></li>
         <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> <em>(1 week ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-plugin"><strong>ocean-plugin</strong></a> — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. <em>(1 week ago)</em></li>
-        <li><a href="https://github.com/VRC-Aperture-Labs/GLaDOSv4"><strong>GLaDOSv4</strong></a> <em>(1 week ago)</em></li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>🚀 Recent Releases</h3>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/v0.9.2"><code>v0.9.2</code></a> <em>(today)</em></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> — <a href="https://github.com/ocean-foundation/ocean/releases/tag/v0.9.3"><code>v0.9.3</code></a> <em>(today)</em></li>
         <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> — <a href="https://github.com/junglehornet/rocketTrades/releases/tag/v2.1.0"><code>v2.1.0</code></a> <em>(6 days ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> — <a href="https://github.com/ocean-foundation/installer/releases/tag/v0.1.2"><code>v0.1.2</code></a> <em>(1 week ago)</em></li>
         <li><a href="https://github.com/ocean-foundation/ocean-c"><strong>ocean-c</strong></a> — <a href="https://github.com/ocean-foundation/ocean-c/releases/tag/nightly-2026.11.23"><code>nightly-2026.11.23</code></a> <em>(4 weeks ago)</em></li>
@@ -228,7 +228,7 @@ extern func half(x i32) float {
 <summary>⭐ <strong>Recently Starred Repositories</strong></summary>
 
 - [mohaLinux](https://github.com/junglehornet/mohaLinux) — custom arch-based desktop linux OS (⭐ 2)
-- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 108350)
+- [t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone (⭐ 108730)
 - [acptui](https://github.com/phil65/acptui) — Terminal UI for AI coding agents, built on ACP v2 (⭐ 1)
 - [installer](https://github.com/ocean-foundation/installer) — Ocean installer (⭐ 2)
 - [ocean-plugin](https://github.com/ocean-foundation/ocean-plugin) — Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more. (⭐ 2)

@@ -93,7 +93,7 @@ Explore full docs and downloads at **[ocean-lang.dev](https://ocean-lang.dev)**.
     <td width="50%" valign="top">
       <strong>Recent Contributions</strong>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> <sub>(1 day ago)</sub></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> <sub>(today)</sub></li>
         <li><a href="https://github.com/ocean-foundation/oceanlang-website"><strong>oceanlang-website</strong></a> <sub>(2 days ago)</sub></li>
         <li><a href="https://github.com/ocean-foundation/ocean-src"><strong>ocean-src</strong></a> <sub>(3 days ago)</sub></li>
         <li><a href="https://github.com/VRC-Aperture-Labs/GLaDOSv4"><strong>GLaDOSv4</strong></a> <sub>(3 days ago)</sub></li>
@@ -104,7 +104,7 @@ Explore full docs and downloads at **[ocean-lang.dev](https://ocean-lang.dev)**.
     <td width="50%" valign="top">
       <strong>Recent Releases</strong>
       <ul>
-        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> <a href="https://github.com/ocean-foundation/ocean/releases/tag/nightly-2026.12.23"><code>nightly-2026.12.23</code></a> <sub>(1 day ago)</sub></li>
+        <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> <a href="https://github.com/ocean-foundation/ocean/releases/tag/nightly-2026.12.24"><code>nightly-2026.12.24</code></a> <sub>(today)</sub></li>
         <li><a href="https://github.com/junglehornet/rocketTrades"><strong>rocketTrades</strong></a> <a href="https://github.com/junglehornet/rocketTrades/releases/tag/v2.1.0"><code>v2.1.0</code></a> <sub>(1 week ago)</sub></li>
         <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> <a href="https://github.com/ocean-foundation/installer/releases/tag/v0.1.2"><code>v0.1.2</code></a> <sub>(1 week ago)</sub></li>
         <li><a href="https://github.com/ocean-foundation/ocean-c"><strong>ocean-c</strong></a> <a href="https://github.com/ocean-foundation/ocean-c/releases/tag/nightly-2026.11.23"><code>nightly-2026.11.23</code></a> <sub>(1 month ago)</sub></li>

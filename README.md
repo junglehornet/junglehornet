@@ -93,12 +93,12 @@ Explore full docs and downloads at **[ocean-lang.dev](https://ocean-lang.dev)**.
     <td width="50%" valign="top">
       <strong>Recent Contributions</strong>
       <ul>
+        <li><a href="https://github.com/VRC-Aperture-Labs/GLaDOSv4"><strong>GLaDOSv4</strong></a> <sub>(today)</sub></li>
+        <li><a href="https://github.com/junglehornet/ocean-v5"><strong>ocean-v5</strong></a> <sub>(today)</sub></li>
         <li><a href="https://github.com/ocean-foundation/oceanlang-website"><strong>oceanlang-website</strong></a> <sub>(2 days ago)</sub></li>
         <li><a href="https://github.com/ocean-foundation/installer"><strong>installer</strong></a> <sub>(2 days ago)</sub></li>
         <li><a href="https://github.com/ocean-foundation/ocean"><strong>ocean</strong></a> <sub>(2 days ago)</sub></li>
         <li><a href="https://github.com/ocean-foundation/ocean-src"><strong>ocean-src</strong></a> <sub>(1 week ago)</sub></li>
-        <li><a href="https://github.com/VRC-Aperture-Labs/GLaDOSv4"><strong>GLaDOSv4</strong></a> <sub>(1 week ago)</sub></li>
-        <li><a href="https://github.com/junglehornet/ocean-v5"><strong>ocean-v5</strong></a> <sub>(1 week ago)</sub></li>
       </ul>
     </td>
     <td width="50%" valign="top">
